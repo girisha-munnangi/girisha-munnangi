@@ -40,15 +40,6 @@ I'm a passionate **DevOps  Engineer ** with over **4 years of experience** in bu
 
 - 🏢 **Qualcomm Technologies Pvt Ltd** – *IT Engineer*  
   Designed and implemented Infrastructure as Code (IaC) using Terraform to automate provisioning and management of AWS cloud infrastructure. 
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=Haripalepu&theme=cobalt2&hide_border=true&include_all_commits=true&count_private=true)
-![](https://streak-stats.demolab.com/?user=Haripalepu&theme=cobalt2&hide_border=true)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Haripalepu&theme=cobalt2&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
 ---
 
 ## 🐍 GitHub Contribution Snake
