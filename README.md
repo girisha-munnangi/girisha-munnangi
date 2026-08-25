@@ -26,29 +26,20 @@ I'm a passionate **DevOps  Engineer ** with over **4 years of experience** in bu
 ### 🔧 What I Do
 
 - 🛠️ Build and manage infrastructure on **AWS** using **Terraform** for repeatable, secure provisioning  
-- ☁️ Operate services on **GAIA Private Cloud** with **Kubernetes** and **Jules**, delivering secure and efficient internal deployments  
-- 🚀 Design high-performance **CI/CD pipelines** using **Azure DevOps**, **GitHub Actions**, **Jenkins**, and **Jules**, reducing delivery friction  
-- 📃️ Manage codebases and collaboration with **GitHub** and **Bitbucket**, ensuring streamlined source control and peer workflows  
+- 🚀 Design high-performance **CI/CD pipelines** using **AWS DevOps**, **GitHub Actions**, **Jenkins**    
 - 🤖 Automate infrastructure and operational tasks using **Linux**, **Shell scripting**, and **Python**, improving consistency and speed  
-- 🧪 Enforce quality with **SonarQube**, and manage artifacts with **Nexus** and **JFrog Artifactory**  
-- 🔐 Secure cloud environments using **IAM**, **RBAC**, and **Azure Key Vault**, ensuring compliance and access control  
-- 📈 Ensure observability and performance with **Splunk**, **Dynatrace**, **Prometheus**, and **CloudWatch**, minimizing downtime
+- 🧪 Enforce quality with **SonarQube**, and manage artifacts with **Nexus Artifactory** and **ECR repository **  
+- 🔐 Secure cloud environments using **IAM**, **RBAC**, ensuring compliance and access control  
 
 ---
 
 ### 💼 Career Snapshot
 
-- 🏢 **JPMorgan Chase** – *Software Engineer II – SRE*  
-  Managing GAIA-based infrastructure with Kubernetes and Jules. Driving CI/CD and observability strategy across critical internal platforms.
+- 🏢 **Persistent Systems** – *Technical support lead – Devops engineer*  
+  •	Designed a fully automated build and deployment platform, integrating Github Actions, Ansible, and Git for CI/CD.
 
-- 🏢 **Presidio** – *Senior DevOps Engineer*  
-  Led cloud automation projects using Terraform, Docker, and CI/CD tools (GitHub Actions, Jenkins) on AWS, resulting in a 40% deployment time reduction.
-
-- 🏢 **CGI** – *Systems Engineer*  
-  Designed secure cloud infrastructure using AWS & Azure. Built CI/CD pipelines, implemented IaC, and improved uptime and efficiency.
-
-- 🏢 **Avineon** – *GIS Engineer*  
-  Developed spatial mapping solutions using AutoCAD. Delivered 24/7 monitoring and ensured data accuracy and map validation integrity.
+- 🏢 **Qualcomm Technologies Pvt Ltd** – *IT Engineer*  
+  Designed and implemented Infrastructure as Code (IaC) using Terraform to automate provisioning and management of AWS cloud infrastructure. 
 
 ---
 
