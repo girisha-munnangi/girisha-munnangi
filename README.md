@@ -5,9 +5,9 @@
 # 👋 Hi, I'm Girisha Munnangi
 
 ### Devops Engineer  @ Persistent systems  
-🚀 DevOps  • Cloud Engineer | AWS & Azure | CI/CD | Kubernetes | Terraform 
+🚀 DevOps | AWS | CI/CD | Kubernetes | Terraform 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=flat)](https://www.linkedin.com/in/haripalepu/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=flat)](https://www.linkedin.com/in/girisha-munnangi-80927718a)
 
 [![Gmail](https://img.shields.io/badge/Email-girishamunnangi@gmail.com-red?logo=gmail&style=flat)](mailto:girishamunnangi@gmail.com)
 
